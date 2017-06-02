@@ -34,3 +34,12 @@ proto=WPA
 #### Configuration du Raspberry Pi (HDMI or VGA Display)
 - [Config Wiki](http://elinux.org/RPiconfig)
 - [Screen Config HDMI-VGA](https://thepihut.com/blogs/raspberry-pi-tutorials/34512708-troubleshooting-a-raspberry-pi-hdmi-vga-adapter)
+
+#### Jouer une vidéo en boucle
+- Lancez le terminal, avec la commande `cd` dirigez-vous à l'emplacement de la vidéo sur le raspberry pi, par exemple : 
+
+```cd /home/pi/Pictures```
+
+- Avec omxplayer, lancez la vidéo avec les options suivantes (en boucle (`--loop`) + pas d'informations écrites au début de la vidéo (`--no-osd`) + fond noir (`--blank`) : 
+
+```omxplayer --loop --no-osd --blank [NOMDELAVIDEO].mp4```
