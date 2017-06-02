@@ -31,7 +31,7 @@ proto=WPA
 - Déconnectez le cable Ethernet, puis retournez sur `192.168.1.1` sur votre navigateur internet.
 - Vérifiez que votre Raspberry Pi est connecté à la WiFi (⚠️ Son adresse IP aura normalement changé, connectez vous en SSH comme avant en modifiant l'adresse IP du Raspberry)
 
-#### Configuration du Raspberry Pi (HDMI or VGA Display)
+#### Ecran VGA + Raspberry Pi (avec adaptateur HDMI)
 - [Config Wiki](http://elinux.org/RPiconfig)
 - [Screen Config HDMI-VGA](https://thepihut.com/blogs/raspberry-pi-tutorials/34512708-troubleshooting-a-raspberry-pi-hdmi-vga-adapter)
 
