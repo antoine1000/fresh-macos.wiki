@@ -33,3 +33,4 @@ proto=WPA
 
 #### Configuration du Raspberry Pi (HDMI or VGA Display)
 [Config Wiki](http://elinux.org/RPiconfig)
+[Screen Config HDMI-VGA](https://thepihut.com/blogs/raspberry-pi-tutorials/34512708-troubleshooting-a-raspberry-pi-hdmi-vga-adapter)
