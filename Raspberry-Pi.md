@@ -35,6 +35,15 @@ proto=WPA
 - [Config Wiki](http://elinux.org/RPiconfig)
 - [Screen Config HDMI-VGA](https://thepihut.com/blogs/raspberry-pi-tutorials/34512708-troubleshooting-a-raspberry-pi-hdmi-vga-adapter)
 
+Mes réglages persos sur mon écran : 
+
+```
+hdmi_ignore_edid=0xa5000080
+hdmi_drive=2
+hdmi_group=2
+hdmi_mode=36  //changez en fonction de la résolution de l'écran, voir liens ci-dessus
+```
+
 #### Jouer une vidéo en boucle
 - Lancez le terminal, avec la commande `cd` dirigez-vous à l'emplacement de la vidéo sur le raspberry pi, par exemple : 
 
