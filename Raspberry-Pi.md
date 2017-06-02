@@ -35,7 +35,7 @@ proto=WPA
 - [Config Wiki](http://elinux.org/RPiconfig)
 - [Screen Config HDMI-VGA](https://thepihut.com/blogs/raspberry-pi-tutorials/34512708-troubleshooting-a-raspberry-pi-hdmi-vga-adapter)
 
-Mes réglages persos sur mon écran : 
+Pour faire fonctionner un vieil écran VGA avec le Raspberry Pi, il faut se procurer un adaptateur **actif** de VGA vers HDMI. Ensuite, il faut modifier le fichier `config.txt` qui se trouve à la racine du Raspberry. Par exemple, j'ajoute les lignes suivantes à la fin du fichier (configuration perso, à customiser selon les écrans) : 
 
 ```
 hdmi_ignore_edid=0xa5000080
