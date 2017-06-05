@@ -41,8 +41,10 @@ Pour faire fonctionner un vieil écran VGA avec le Raspberry Pi, il faut se proc
 hdmi_ignore_edid=0xa5000080
 hdmi_drive=2
 hdmi_group=2
-hdmi_mode=36  //changez en fonction de la résolution de l'écran, voir liens ci-dessus
+hdmi_mode=36  //changez en fonction de la résolution de l'écran, voir lien ci-dessous
 ```
+
+[config.txt options](https://www.raspberrypi.org/documentation/configuration/config-txt/video.md)
 
 #### Jouer une vidéo en boucle
 - Lancez le terminal, avec la commande `cd` dirigez-vous à l'emplacement de la vidéo sur le raspberry pi, par exemple : 
