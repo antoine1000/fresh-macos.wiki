@@ -12,6 +12,9 @@ The idea is to emulate a **ZSH shell**, via the Bash shell from **Bash on Ubuntu
 * **Download Hyper**, and configure it in a way that **it use the ZSH shell by default**.
 * Tweak some **preferences**, add some plugins, and that's it!
 
+
+***
+
 ### 1. Download Ubuntu for Windows (also called WSL : Windows Subsystem for Linux)
 - Go to the Microsoft Store and download Ubuntu
 - You now need to enable Ubuntu in your computer. Active the *developer mode* in your **Update Preferences** (in your computer's parameters). Then go to "Applications and functionnality" and scroll down to "Programs and features". On the side bar on the left, click on "Activate or desactivate Window features", check "Windows Linux Subsystem" and restart your computer.
@@ -19,6 +22,9 @@ The idea is to emulate a **ZSH shell**, via the Bash shell from **Bash on Ubuntu
 
 Precision : 
 > your local drives are mounted on this Linux image so if you have a C:/ drive, you will need to access it from `/mnt/c/`.
+
+
+***
 
 ### 2. Install ZSH and Oh-My-ZSH
 - We can install git and curl, for later purposes. By default, they are already installed but it costs nothing to do it just in case. Type this command in your Bash terminal and press Enter : 
@@ -32,6 +38,9 @@ Precision :
 - And same for Oh-My-ZSH : 
 
 `sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"`
+
+
+***
 
 ### 3. Define ZSH as your default shell
 
@@ -53,6 +62,8 @@ fi
 ⚠️ Important : **Don't modify `.bashrc` or `.zshrc` with any editor coming from Windows** (Sublime Text, Atom, Notebloc...etc). The files will be corrupted (because of the meta-data), and you will have to start from the beggining and reinstall everything... So, use only `nano` or `vim` from the Bash and/or ZSH temrinal. [See this issue](https://github.com/Microsoft/WSL/issues/87) for more details.
 
 
+***
+
 ### 4. Install and configure Hyper terminal
 
 - Install Hyper terminal from the [project's homepage.](https://hyper.is/).
@@ -64,6 +75,39 @@ fi
 It will use Bash as the default shell in Hyper. But remember, we told Bash to launch ZSH by default, so in reality Hyper will run ZSH!
 
 - Save `.hyper.js` and restart Hyper. Now it should start ZSH.
+
+
+***
+
+### 5. Install some themes/plugins to have a fancy terminal
+
+All this work is certainly for having access to UNIX commands, but also for having a good looking terminal. You can stop the guide here if you don't care, but here is my collection of **Oh-My-ZSH** & **Hyper** themes and plugins.
+
+##### Oh-My-ZSH
+- theme : **theunraveler** → My favorite theme, very minimalist but show you the essential (try it with git)
+- **zsh-syntax-highlighting** → A must have. Highlights every available commands in your terminal like `cd`, `git` or `npm`, for exemple.
+- **z** → Allows you to find easily previously visited directories. For exemple, if you did `cd Documents/Pictures/Summer/my-dog`, you can type `z dog` and it will bring you to that folder directly.
+
+***
+
+Install z. A nice plugin that allows you to find folder more easily.
+
+```
+git clone https://github.com/Kerren/z.git ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/z`
+nano ~/.zshrc
+```
+// add z to the plugins in the .zshrc file and save
+```plugins=(
+  [otherplugins...] z
+)
+```
+
+and `source` .zshrc to "refresh" the file in your Hyper terminal.
+
+`source ~./zshrc`
+
+
+***
 
 
 ### 💁‍♂️ Tips
