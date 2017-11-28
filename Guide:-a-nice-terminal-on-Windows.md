@@ -90,25 +90,33 @@ All this work is certainly for having access to UNIX commands, but also for havi
 
 ***
 
-Install z. A nice plugin that allows you to find folder more easily.
+###### Z
+
+We first need to clone the repository in our Oh-My-ZSH plugins folder : 
+
+`git clone https://github.com/Kerren/z.git ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/z`
+
+Then, we open our .zshrc file :
+
+`nano ~/.zshrc`
+
+Add z to the plugins list in the .zshrc file, save and exit.
 
 ```
-git clone https://github.com/Kerren/z.git ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/z`
-nano ~/.zshrc
-```
-// add z to the plugins in the .zshrc file and save
-```plugins=(
+plugins=(
   [otherplugins...] z
 )
 ```
 
-and `source` .zshrc to "refresh" the file in your Hyper terminal.
+Source .zshrc to "refresh" the file in your Hyper terminal : 
 
 `source ~./zshrc`
 
+Now z should be working !
+
+⚠️ I use [a fork of the z project](https://github.com/Kerren/z) that fix some issues with Ubuntu on Windows, feel free to change the url by the [original repository](https://github.com/rupa/z) in the "git clone command"
 
 ***
-
 
 ### 💁‍♂️ Tips
 
